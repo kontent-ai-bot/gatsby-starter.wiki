@@ -1,1 +1,0 @@
-![test2](https://gabeacon20180828032302.azurewebsites.net/api/UA-69014260-4?useReferer)
