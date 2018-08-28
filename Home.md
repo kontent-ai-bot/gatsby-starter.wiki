@@ -1,2 +1,2 @@
 Welcome to the cloud-gatsby wiki!
-![asdf](https://gabeacon20180828024632.azurewebsites.net/api/ua-12345-1?useReferer)
+![GA Beacon GIF](https://gabeacon20180828032302.azurewebsites.net/api/UA-69014260-4?useReferer)
